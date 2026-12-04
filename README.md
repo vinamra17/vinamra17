@@ -8,7 +8,7 @@
 
 <br/>
 
-`VJ_TERMINAL` · `SESSION ACTIVE` · `EST`
+`TERMINAL` · `SESSION ACTIVE` · `EST`
 
 <br/>
 
@@ -17,8 +17,8 @@
 │                                      │
 │  USER      : VINAMRA                 │
 │  ROLE      : ASPIRING QUANT          │
-│  EDUCATION : CS @ UMASS AMHERST       │
-│  STATUS    : ONLINE                  │
+│  EDUCATION : CS @ UMASS AMHERST      │
+│  STATUS    : INVISIBLE               │
 │                                      │
 └──────────────────────────────────────┘
 ```
